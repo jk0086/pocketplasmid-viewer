@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use PocketPlasmid, please cite the version used."
+title: "PocketPlasmid — Android Plasmid Viewer"
+type: software
+version: "0.2.0-beta"
+authors:
+  - name: "PocketPlasmid contributors"
+repository-code: "https://github.com/jk0086/pocketplasmid-viewer"
+abstract: "An offline Android viewer for plasmid maps, annotated DNA records and sequence searches."

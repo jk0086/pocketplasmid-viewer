@@ -1,0 +1,13 @@
+{
+  "appId": "org.pocketplasmid.viewer",
+  "appName": "PocketPlasmid",
+  "webDir": "dist/web",
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "disable"
+    }
+  }
+}
