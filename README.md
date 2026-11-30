@@ -2,13 +2,15 @@
 
 A free, offline, open-source plasmid and DNA sequence viewer for Android.
 
-**[Download the Android APK · 0.2.0 Beta](https://github.com/jk0086/pocketplasmid-viewer/releases/download/v0.2.0-beta/PocketPlasmid-v0.2.0-beta.apk)** · [License notices](THIRD_PARTY_NOTICES) · [Installation and checksum](docs/INSTALL.md) · [简体中文](README.zh-CN.md)
+**[Download the Android APK · 0.2.1 Beta](https://github.com/jk0086/pocketplasmid-viewer/releases/download/v0.2.1-beta/PocketPlasmid-v0.2.1-beta.apk)** · [License notices](THIRD_PARTY_NOTICES) · [Installation and checksum](docs/INSTALL.md) · [简体中文](README.zh-CN.md)
 
 The download link activates when the maintainer publishes the release. During private review, authorized maintainers can download the attached APK from [Releases](https://github.com/jk0086/pocketplasmid-viewer/releases). Install the signed APK directly on Android 7.0 or newer. Keep Android System WebView up to date.
 
 | Plasmid map | Feature details | Sequence search |
 |:---:|:---:|:---:|
 | <img src="docs/screenshots/en-map.png" width="225" alt="Circular map of the public 64-base sample"> | <img src="docs/screenshots/en-features.png" width="225" alt="Feature details with strand and segments"> | <img src="docs/screenshots/en-search.png" width="225" alt="Forward and reverse sequence search hits"> |
+
+Read the complete third-party license and copyright notices offline in **Settings → About → Open-source licenses**. The APK and the Google Play bundle include the same text.
 
 ## Open a record
 
@@ -25,4 +27,4 @@ Open a single SnapGene **.dna**, GenBank or FASTA file with the system picker, u
 
 [Build from source](docs/BUILD.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Privacy](docs/privacy/index.html) · [Changelog](CHANGELOG.md)
 
-The proposed [MIT license](LICENSE) for project-owned code awaits the rights holder’s approval. Third-party components retain their own licenses. Download the [third-party notices](https://github.com/jk0086/pocketplasmid-viewer/releases/download/v0.2.0-beta/THIRD_PARTY_NOTICES) alongside the APK or browse the [bundled notices](THIRD_PARTY_NOTICES).
+The proposed [MIT license](LICENSE) for project-owned code awaits the rights holder’s approval. Third-party components retain their own licenses. A [standalone copy of the in-app notices](THIRD_PARTY_NOTICES) also accompanies the release.

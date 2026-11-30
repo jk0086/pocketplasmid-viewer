@@ -1,6 +1,6 @@
 PocketPlasmid • Third-party licenses / 第三方许可
 
-Runtime packages and notices are listed below. The complete dependency inventories accompany the source candidate.
+Runtime packages and notices are listed below. The complete dependency inventories accompany the source repository.
 
 Local modifications: seqparse 0.2.2 handles single SnapGene feature records through a hash-verified postinstall patch. The Vite build omits the unused automatic detector table from the pinned renderer. Source annotation remains authoritative.
 
@@ -894,7 +894,13 @@ USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 timers 0.1.1 — MIT
 
-The package and matching 0.1.1 upstream README declare MIT. Neither supplies a named copyright notice. The grant and warranty clauses below are the referenced SPDX MIT terms; no holder or year has been inferred.
+The package and matching 0.1.1 upstream README declare MIT. Neither supplies a named copyright notice. Verbatim license section from the tagged README:
+
+## Lisence
+
+MIT
+
+The grant and warranty clauses below are the referenced SPDX MIT terms; no holder or year has been inferred.
 
 https://github.com/popomore/schedule/blob/d400ce94b22686faf0b717259040e6b0615250e6/README.md
 

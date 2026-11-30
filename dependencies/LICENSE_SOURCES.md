@@ -16,3 +16,7 @@ The timers MIT clauses are reproduced from [SPDX](https://github.com/spdx/licens
 [Upstream source](https://github.com/Lattice-Automation/seqparse/tree/a4b1bf338f48c9d043fc4e58f5202fc1272675bd) · [Local patch](../app/scripts/patch-seqparse.cjs)
 
 Original distribution SHA-256: 8738059073222186f3689d35e8fc9fb934fc1464c071ebb30be76511f117d0c1. After the singleton-feature normalization: da01d088ff01bd00996aa434add2101c65529a213954034038632ff738954c89. The build checks both values. The original license and attribution are preserved. The [Vite configuration](../app/vite.config.ts) also omits an unused automatic-detector fixture table from the pinned renderer.
+
+## Offline distribution
+
+APK and AAB include the repository notices. The timers entry quotes the complete license section of the tagged upstream README, whose original heading is “Lisence”. It declares MIT. The separate MIT grant and warranty text is attributed to the pinned SPDX source above.

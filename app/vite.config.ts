@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { defineConfig, normalizePath, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
@@ -17,6 +18,19 @@ function stripUnusedDetectorFixtures(): Plugin {
 }
 
 export default defineConfig({
-  plugins: [stripUnusedDetectorFixtures(), react()],
+  plugins: [
+    stripUnusedDetectorFixtures(),
+    react(),
+    {
+      name: 'package-offline-license-text',
+      generateBundle() {
+        this.emitFile({
+          type: 'asset',
+          fileName: 'THIRD_PARTY_NOTICES.txt',
+          source: readFileSync(new URL('./src/third-party.txt', import.meta.url)),
+        });
+      },
+    },
+  ],
   build: { outDir: 'dist/web', emptyOutDir: true },
 });

@@ -18,4 +18,6 @@ On Windows use `gradlew.bat :app:assembleRelease` in PowerShell as `.\gradlew.ba
 
 The npm postinstall script verifies and applies the pinned seqparse singleton-feature patch; Vite removes an unused detector fixture table. See [dependency provenance](../dependencies/LICENSE_SOURCES.md). Run the web build before Capacitor sync so Android receives the generated assets and bilingual app labels.
 
-中文：按上述顺序安装锁定的依赖、运行公开测试、生成网页资源并同步 Android，再用项目提供的 Gradle wrapper 构建。此源码对应 0.2.0-beta。不同主机编译的 APK 可能因工具和签名不同而产生不同哈希。
+中文：按上述顺序安装锁定的依赖、运行公开测试、生成网页资源并同步 Android，再用项目提供的 Gradle wrapper 构建。此源码对应 0.2.1-beta。不同主机编译的 APK 可能因工具和签名不同而产生不同哈希。
+
+The UI and the standalone packaged asset use the same UTF-8 source, app/src/third-party.txt. In an APK the text is assets/public/THIRD_PARTY_NOTICES.txt. In an AAB it is base/assets/public/THIRD_PARTY_NOTICES.txt.
