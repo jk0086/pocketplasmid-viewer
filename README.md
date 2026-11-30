@@ -2,9 +2,9 @@
 
 A free, offline, open-source plasmid and DNA sequence viewer for Android.
 
-**[Download the Android APK · 0.2.1 Beta](https://github.com/jk0086/pocketplasmid-viewer/releases/download/v0.2.1-beta/PocketPlasmid-v0.2.1-beta.apk)** · [License notices](THIRD_PARTY_NOTICES) · [Installation and checksum](docs/INSTALL.md) · [简体中文](README.zh-CN.md)
+**[Download APK](https://github.com/jk0086/pocketplasmid-viewer/releases/tag/v0.2.1-beta)** · [Installation and checksum](docs/INSTALL.md) · [简体中文](README.zh-CN.md)
 
-The download link activates when the maintainer publishes the release. During private review, authorized maintainers can download the attached APK from [Releases](https://github.com/jk0086/pocketplasmid-viewer/releases). Install the signed APK directly on Android 7.0 or newer. Keep Android System WebView up to date.
+For Android 7.0 or newer, open the release page and select **PocketPlasmid-v0.2.1-beta.apk** under Assets. Open the downloaded file to install it.
 
 | Plasmid map | Feature details | Sequence search |
 |:---:|:---:|:---:|
@@ -25,6 +25,6 @@ Open a single SnapGene **.dna**, GenBank or FASTA file with the system picker, u
 
 ## Development and attribution
 
-[Build from source](docs/BUILD.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Privacy](docs/privacy/index.html) · [Changelog](CHANGELOG.md)
+[Build from source](docs/BUILD.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Privacy policy](https://jk0086.github.io/pocketplasmid-viewer/privacy/) · [Changelog](CHANGELOG.md)
 
-The proposed [MIT license](LICENSE) for project-owned code awaits the rights holder’s approval. Third-party components retain their own licenses. A [standalone copy of the in-app notices](THIRD_PARTY_NOTICES) also accompanies the release.
+Copyright © 2026 Jackson Hou. The [MIT license](LICENSE) permits commercial use of the project code. Third-party components retain their [respective licenses](THIRD_PARTY_NOTICES). Contact [jacksonforgame@163.com](mailto:jacksonforgame@163.com).

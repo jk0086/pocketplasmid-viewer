@@ -4,6 +4,12 @@ title: "PocketPlasmid — Android Plasmid Viewer"
 type: software
 version: "0.2.1-beta"
 authors:
-  - name: "PocketPlasmid contributors"
+  - family-names: "Hou"
+    given-names: "Jackson"
+    email: "jacksonforgame@163.com"
 repository-code: "https://github.com/jk0086/pocketplasmid-viewer"
 abstract: "An offline Android viewer for plasmid maps, annotated DNA records and sequence searches."
+
+license: MIT
+date-released: 2026-12-01
+url: "https://github.com/jk0086/pocketplasmid-viewer"
